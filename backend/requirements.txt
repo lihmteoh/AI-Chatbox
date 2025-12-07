@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-dotenv
+openai
+fastembed
+numpy
+python-multipart   # if you accept file uploads
+python-dotenv   

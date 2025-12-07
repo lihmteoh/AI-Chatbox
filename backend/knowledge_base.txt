@@ -1,0 +1,232 @@
+Clarity software registration:
+1. Open Clarity.
+2. Go to Help → About.
+3. Click Registration.
+4. Enter your license key exactly as provided.
+5. If you see "Invalid serial number", ensure:
+   - Correct key for your instrument type
+   - Check for extra spaces
+
+SubscribeNet login steps for customer:
+1. Visit https://agilent.subscribenet.com
+2. Click "Click Here"
+3. Register with authorization code in lavender envelope 
+4. Use your corporate email
+5. Click "Submit"
+6. Login to your account
+
+SubscribeNet login (LSCA account) for internal Agilent:
+1. Please proceed to register for the LSCA Account at:  https://softserv.cos.agilent.com/register.html
+2. Your manager will be prompted via email to approve your access.
+
+LSG account or Emergency Account:
+1. Please register for the LSG Support accounts using the link: https://softserv.cos.agilent.com/licsupreg.html
+
+Merge Account Requirement:
+1.  Valid business reasons for license transfers are as follows: 
+- Change name of the company  
+- Mergers of companies 
+- Donations of equipment to non-profit organizations 
+- Company acquisition 
+
+Steps to Generate your license:
+1. Select “Generate or View Licenses” from the left navigation panel in the account. 
+2. Place a checkmark into each box next to the license you wish to generate. Select “Generate.” 
+3. Enter a license quantity for each selected license, enter the MAC address of the target PC and a host name. 
+4. Select “Generate.” 
+5. Download the license file to a location on your local drive or save to a USB stick. 
+
+Steps to Install your license:
+1. The license must be added to your system using the OpenLab Control Panel.  
+2. Start the Control Panel from any machine connected to the system you want to install the license for.  
+3. Navigate to Start > All Programs > Agilent Technologies > OpenLab > OpenLab Control Panel > Administration > Licensing.  
+4. Click Add. 
+5. Install the license by:  
+5a. Using the license file option to browse to and open the license file (.lic) saved from the license generation process in SubscribeNet.  
+5b. Selecting the License Text option and copying the license text from a text file received into the provided field.  
+6. Click OK.  
+7. The Administration interface in the OpenLab Control Panel will now display the status of installed licenses. 
+
+Steps to Return your license:
+1. Click on the 'Manage Licenses by Host' button on the left-navigation bar in the 'Licenses' section. 
+2. Select your license host by entering the Host ID or Host Name. You may also select your license host using the Existing Hosts pull down. 
+3. Click the 'Return All' button. This will return all licenses for the license Host to the license pool for redeployment. 
+4. You will receive a confirmation email on the successful or unsuccessful returns. If unsuccessful, you will need to contact support to request additional returns.
+
+Will return license affect the instrument function?
+1. Returning the licenses will not affect the functionality of the software installed on the machines. 
+2. Please proceed to return the licenses from the account and advise once completed.  
+
+How to register authorization code:
+1. Customers may follow the steps outlined in the link: https://www.agilent.com/en/support/register-openlab-cds-license-authorization-code-in-subscribenet-faq
+
+Host name for License Generation
+1. Please enter a valid Computer Name when generating the license.
+2. Please proceed to return and regenerate the license using a valid computer name. 
+
+NIST/ Mass Spectral Library/ G1033
+1. NIST software and licenses are not managed in SubscribeNet for customer entitlement. 
+2. Please contact service channel assist at https://fsg-assist.chem.agilent.com/
+
+Lab Advisor licensing 
+1. Lab Advisor licensing is not managed in SubscribeNet. 
+2. Please click onto the link to access License Keys- fselicense.pl29.agilent.com
+
+G2070BA
+1. G2070BA is a legacy ChemStation product and its software and licensing are not managed through SubscribeNet.
+2. The codes provided in the yellow envelopes are not authorization codes; they are registration numbers and do not require activation in the SubscribeNet.
+
+PAL3 drivers 
+1. The PAL3 drivers are not managed in SubscribeNet for customer entitlement.
+2. For assistance , please contact Agilent Technical Support. 
+- Call 1-800-227-9770 Option 3 (for customers in the US and Canada) 
+- Contact your https://www.agilent.com/en/contact-us/page
+- For enterprise customers: Contact the https://servicedesk.li.agilent.com/servicedesk/customer/user/login?nokerberos&destination=plugins%2Fservlet%2Fdesk%2Fsite%2Fsupport
+
+Microlab licenses 
+1. The Microlab licenses are not managed in SubscribeNet.Only MicroLab software is managed in SubscribeNet. 
+2. For Microlab license generation or assistance, please contact Agilent Technical Support directly, as they handle Microlab software licensing. 
+3. Please contact Agilent Technical Support. 
+- Call 1-800-227-9770 Option 3 (for customers in the US and Canada) 
+- Contact your https://www.agilent.com/en/contact-us/page
+- For enterprise customers: Contact the https://servicedesk.li.agilent.com/servicedesk/customer/user/login?nokerberos&destination=plugins%2Fservlet%2Fdesk%2Fsite%2Fsupport
+
+ICP Expert software
+1. The ICP Expert software licenses are hardware-based and are not managed through SubscribeNet.
+2. For assistance with transferring or setting up the ICP Expert on a new PC, we recommend contacting the Agilent Technical Support team directly.
+
+Replacement of physical media
+1. The replacement of physical media (such as USB installers) is not managed through SubscribeNet.
+2. We recommend that you contact your local Agilent Sales Representative team for assistance in obtaining a replacement USB installer.
+
+SpectrAA license
+1. SpectrAA licenses are not managed in SubscribeNet.
+2. For assistance, please contact the technical support team responsible for this product; the email address is fsg-aa@agilent.com.
+
+MPP license/Workbench licenses/ICP-OES/ICP-MES/G3673B/GPC Software/G1710FA/G7201A/G5273BA/G2170BA/G3849AA/G6829AA/Cirrus GPC (G7818AA) /Qlik dashboards/G6861AA/Cary Eclipse (Fluorescence Spectrophotometer)
+1. The software licenses is not managed in SubscribeNet. 
+2. Please contact local Agilent Support Representative for assistance:
+- Call 1-800-227-9770 Option 3 (for customers in the US and Canada) 
+- Contact your https://www.agilent.com/en/contact-us/page
+- For enterprise customers: Contact the https://servicedesk.li.agilent.com/servicedesk/customer/user/login?nokerberos&destination=plugins%2Fservlet%2Fdesk%2Fsite%2Fsupport
+
+Integrated Headspace Control software 
+1. The Integrated Headspace Control software is not managed in SubscribeNet for customer entitlement. 
+2.Please contact local Agilent Support Representative for assistance:
+- Call 1-800-227-9770 Option 3 (for customers in the US and Canada) 
+- Contact your https://www.agilent.com/en/contact-us/page
+- For enterprise customers: Contact the https://servicedesk.li.agilent.com/servicedesk/customer/user/login?nokerberos&destination=plugins%2Fservlet%2Fdesk%2Fsite%2Fsupport
+
+OpenLab CDS EZChrom Compact software 
+1. The OpenLab CDS EZChrom Compact software is not managed in SubscribeNet. 
+2. EZChrom Compact software ships with a physical copy of the version of software that is current at the time of shipment.
+3. If the customer has misplaced the software, you may assist with a Media Order or providing a download link via the LSCA account on behalf of the customer.
+
+Value Line products/PAL3 Control Software
+1. Value Line products/PAL3 Control Software and its software are not managed in SubscribeNet. 
+2.The software ships with a physical copy of the version of software that is current at the time of shipment.
+
+password reset
+1. Please click onto the link to reset password: https://agilent.subscribenet.com/control/agil/password
+
+"Generate license" is missing in account:
+1. Please register for the LSG Support accounts using the link: https://softserv.cos.agilent.com/licsupreg.html
+2. Once you have the LSG account access, you will be able to view the "generate license" tab.
+
+We attempt to use the OpenLab CDS ChemStation Workstation VL license, but it says there is so license error.
+1. M8311AA OpenLab CDS ChemStation Workstation VL license need to generate together with M8506AA OpenLab CDS Inst. Driver for LC Core VL.
+2. The VL ChemStation license cannot run instruments on its own. It requires the matching VL instrument driver entitlement.
+
+I’m getting stuck on it “install your license”. This is a new computer, so when I go to Start > All Programs I don’t have Agilent Technologies or OpenLab folders yet, so I don’t have a place to put my licenses.
+1. You will need to install the OpenLab software first before you can add the license.
+2. The installation media can be downloaded directly from your SubscribeNet account.
+
+How to view the license on the PC?
+1. Open the Start Menu
+2. Search for Agilent License Manager
+3. Launch it
+4. Under "Installed Licenses" or "Available Licenses"
+
+Is LTS 01.11 the correct version for Windows 11?
+1. Yes. OpenLab ChemStation LTS 01.11 is the current Long-Term Support (LTS) release and is the version that supports Windows 11.
+2. LTS 01.11 provides the same core ChemStation functionality as C.01.10, including GC control and data acquisition, with improvements in stability, security, and OS compatibility.
+There may be minor interface or workflow changes, but instrument control and data processing capability remain the same or improved.
+
+For OpenLab CDS software upgrade to Version 2.8, will this include all updates that have been made to this specific version? In the release notes, there is a Feature Pack 1 and Feature Pack 2, will any of this apply to us?
+1. Your upgrade entitlement for OpenLab CDS 2.8 includes the base 2.8 release plus all cumulative updates that have been made available for that version (including Update 08). When you download OpenLab CDS 2.8 from SubscribeNet, it will already include the most current update package that Agilent has released for that version.
+2. Feature Pack 1 and Feature Pack 2 are not separate downloads. Their content is already incorporated into the corresponding 2.8 updates. If your entitlement includes OpenLab CDS 2.8, you will automatically receive the latest available build for that version, which includes the Feature Pack content applicable to your licensed modules.
+
+ESW Update 12.1.117
+1. The ESW Update 12.1.117 for LC/MSD iQ+Pro iQ is not available for customers entitlement.
+
+I am wondering with just “Instrument Connection” lic, how does Subscribenet know that the user has LCMS?
+1. Regarding the Instrument Connection license: please note that it only enables software connection capabilities and does not indicate whether the customer owns an LC/MS, LC, CE, GC, or any other specific instrument type. 
+2. SubscribeNet determines instrument eligibility based on the entitlement data provided, not from the Instrument Connection license itself.
+
+Error: An invalid License Quantity was provided
+1. This error likely indicates an issue with how the entitlement is mapped in SubscribeNet, rather than a wrong product type or the downgrade itself.
+2. Please try the generation process one more time, making sure only specific items are selected in the exact required quantity.
+3. For example, The generation should work when selecting exactly: 1 × M8602AA + 4 × M8253AA.
+
+The Agilent CE Driver license appears on the Agilent CE-LIF and Agilent CE systems, but it is not listed for the Agilent CE-MS system.
+1. The Agilent CE Driver license is only required and displayed for CE-LIF and standard CE systems.
+2. For CE-MS systems, the CE Driver license does not appear separately because the CE-MS configuration uses a different driver package, and the CE functionality is included within the CE-MS instrument control setup.
+3. As a result, the CE Driver license will not be listed under the CE-MS system, even though the instrument control is fully enabled.
+
+How to register the renewal authorization code?
+1. We are not able to add a license directly into SubscribeNet. 
+2. A renewal authorization code can only be registered under an existing SubscribeNet account that already contains the corresponding base product.
+
+Can you help me to renew the license?
+1. SubscribeNet Support handles only the license and entitlement side, and we are not able to process renewals directly. 
+2. License renewals must be handled through your local Agilent Sales Representative, as they are the only team authorized to provide quotations and process orders.
+
+“Upgrade” button in my account is used for what?
+1. This option is used to upgrade the software licenses to the latest eligible version.
+
+Can you please point me in the right direction of where I can get the installation instructions.
+1.SubscribeNet provides access to licenses, but the installation guides and software setup instructions are handled by the Agilent Technical Support team.
+2. Please contact local Agilent Support Representative for assistance:
+
+Currently, downloading any license from the subscribenet website is very slow.
+1. Please try to generate only one ANY license at a time, as the file size can be quite large and generating multiple licenses simultaneously may cause delays.
+
+Is there a tutorial program or course for Agilent Open Lab?
+1. You may visit the Agilent University website at https://www.agilent.com/en/product/software-informatics/analytical-software-suite/chromatography-data-systems/openlab-cds/onboarding?utm_source=chatgpt.com to explore available OpenLab courses and register for the ones that best fit your needs.
+
+Could you convert/downgrade our license to be compatible with Chemstation 10?
+1. Unfortunately, we’re unable to convert or downgrade an existing ChemStation 11 license to make it compatible with ChemStation 10. Each ChemStation version requires its corresponding license version.
+2. If ChemStation 10 must be used due to instrument compatibility, please reach out to your local Agilent Technical Support team to review possible options.
+
+The current version of OpenLab Chemstation LTS 01.11 is compatible with this Window 11?
+1. OpenLab ChemStation LTS 01.11 is officially supported on Windows 10 (64-bit).
+At this time, Windows 11 is not a validated or supported operating system for this version, so we cannot guarantee full functionality or compatibility.
+2. If your organization plans to migrate to Windows 11, we recommend contacting your local Agilent Technical Support team for guidance on validated software versions or upgrade options that are compatible with Windows 11.
+
+OpenLab ChemStation C.01.01 working on a Windows 7 computer. Can you tell me whether this ChemStation version needs to generate a license file in SubscribeNet?
+1. OpenLab ChemStation C.01.01 is an older version and does not require a license file to be generated in SubscribeNet, as that system was not yet in use for license management at the time of its release.
+2. However, please note that ChemStation C.01.01 is not compatible with Windows 10 — it was designed for Windows 7 and earlier operating systems.
+3. To use the software on a Windows 10 computer, the customer would need to upgrade to a more recent version of OpenLab CDS ChemStation that officially supports Windows 10.
+
+Is there a phone number I can call for future urgent field needs?
+1. SubscribeNet Support does not have a direct phone line. All SubscribeNet-related requests are handled exclusively via email, as this allows us to trace entitlements, investigate account details, and coordinate with internal teams when needed.
+2. Our hours of operation are Malaysia Time UTC+8 → 8:00 AM–5:00 PM MYT = 12:00 AM–9:00 AM UTC. Monday to Friday.
+
+If I was to IOS (Internal Order System) the license for them, would I be able to give you the license key and you upload that to their SubscribeNet?
+1. SubscribeNet Support cannot upload or manually add a license file—the entitlement must come from a valid authorization code or sales order fulfillment.
+2. Once the entitlement is available, the customer can register the authorization code themselves in their SubscribeNet account.
+
+I need to generate the temporary license. How to I get the access?
+1. Please register for the LSG Support accounts using the link: https://softserv.cos.agilent.com/licsupreg.html
+
+Can we change the account name?
+1. Please provide supporting documentation—such as a newsletter, announcement, or other official communication for company name change to the Support Team.
+2. They will review and process your request.
+
+How to add new member in SubscribeNet account?
+1. Login to your SubscribeNet Account
+2. Click "Account Members"
+3. Click "Add New Member"
+4. Enter all detail information of new member
+5. Tick "Account Administration" & " Get Downloads"
+6. Save

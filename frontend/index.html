@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <meta charset="UTF-8" />
+  <title>Agilent AI Chatbox</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    /* Floating Chat Bubble */
+    #chat-toggle {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      width: 60px;
+      height: 60px;
+      background: #0085CA;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      cursor: pointer;
+      font-size: 28px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: 0.3s;
+    }
+	
+	#messages {
+	  scroll-behavior: smooth;
+	}
+
+    #chat-toggle:hover {
+      background: #00A3E0;
+    }
+
+    /* Chat Window */
+    #chatbox {
+      position: fixed;
+      bottom: 100px;
+      right: 25px;
+      width: 350px;
+      height: 500px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    #header {
+      background: #0085CA;
+      color: white;
+      padding: 12px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    #messages {
+      flex: 1;
+      padding: 10px;
+      overflow-y: auto;
+      background: #f3f7fa;
+    }
+
+    .msg {
+      margin: 10px 0;
+    }
+
+    .user .bubble {
+      background: #0085CA;
+      color: white;
+      padding: 10px;
+      border-radius: 10px;
+      max-width: 80%;
+      display: inline-block;
+    }
+
+	.bot .bubble {
+	  background: #eef5f9;
+	  border-left: 4px solid #0085CA;
+	  padding: 10px 14px;
+	  border-radius: 10px;
+	}
+	
+	#faq-container {
+	  position: fixed;
+	  bottom: 610px;
+	  right: 25px;
+	  width: 350px;
+	  padding: 5px;
+	}
+
+	.faq-card {
+	  background: #eef5f9;
+	  border: 1px solid #0085CA;
+	  border-radius: 8px;
+	  padding: 10px;
+	  margin-bottom: 6px;
+	  cursor: pointer;
+	  transition: 0.2s;
+	}
+
+	.faq-card:hover {
+	  background: #d8ebf8;
+	}
+
+	.bubble {
+	  display: inline-block;
+	  padding: 10px 14px;
+	  border-radius: 12px;
+	  max-width: 90%;
+	  font-size: 14px;
+	  line-height: 1.4;
+	  word-wrap: break-word;
+	  white-space: pre-wrap; /* Important for tidy formatting */
+	  overflow-wrap: anywhere; /* Breaks long URLs */
+	}
+	
+	.bubble ol {
+	  margin: 6px 0 6px 18px;
+	  padding-left: 18px;
+	}
+
+	.bubble ol li {
+	  margin-bottom: 6px;
+	  line-height: 1.4;
+	}
+
+	.bubble h1, .bubble h2, .bubble h3 {
+	  margin: 5px 0;
+	  font-weight: bold;
+	}
+
+	.bubble ul {
+	  padding-left: 20px;
+	}
+
+	.bubble li {
+	  margin: 2px 0;
+	}
+
+	.bubble a {
+	  color: #0085CA;
+	  text-decoration: underline;
+	  word-wrap: break-word;
+	}
+
+	.chat-link {
+	  color: #0085CA;
+	  text-decoration: underline;
+	  word-wrap: break-word;
+	  overflow-wrap: anywhere;
+	}
+
+	.chat-link:hover {
+	  color: #00A3E0;
+	}
+
+    #input-area {
+      display: flex;
+      border-top: 1px solid #ccc;
+    }
+
+    #text {
+      flex: 1;
+      border: none;
+      padding: 10px;
+      font-size: 14px;
+    }
+
+    #sendBtn {
+      background: #0085CA;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+    }
+
+    #sendBtn:hover {
+      background: #00A3E0;
+    }
+  </style>
+</head>
+
+<body>
+<div id="faq-container"></div>
+
+<!-- Floating Chat Bubble -->
+<div id="chat-toggle">💬</div>
+
+<!-- Chat Window -->
+<div id="chatbox">
+  <div id="header">Agilent AI Assistant</div>
+  <div id="messages"></div>
+
+  <div id="input-area">
+    <input id="text" type="text" placeholder="Ask your question..." />
+    <button id="sendBtn">Send</button>
+  </div>
+</div>
+
+<script src="./widget.js"></script>
+
+</body>
+</html>
